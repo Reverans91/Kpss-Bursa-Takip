@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T06:54:31.157119+00:00",
+  "updated_at": "2026-11-29T12:48:27.104431+00:00",
   "source": "Google News RSS",
-  "total_jobs": 133,
+  "total_jobs": 124,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1809,132 +1809,6 @@
       "date": "Fri, 30 Oct 2026 12:48:38 GMT",
       "search_query": "Bursa memur alımı KPSS",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUxzSE00UktxZVhoRmhQc21qbzJYMDF2T0g0VDZXT1NrOXhyRWJIRlY3ekJmRGFDVkREYVBna2ZrNUJjeFV1TzMxXzFpRUhlbnRZNVVpYjJRNi1WdnRNb3NVOFFMSzJ0MVVLUjk2RWM2anFBajN1ZWJSSkUzaThYbWFQZk1GbVBZSzB4NEdlT2xYYmJYSE5WNHI3dS1sM1FNN0diejNNanMtZG9M?oc=5\" target=\"_blank\">KPSS 60 PUAN VE ÜZERİ İLE MEMUR ALIMI YAPAN KURUMLAR, KADROLAR | Özgün Haberler</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "BTÜ’lü Öğrenciler COP31’de Görev Alacak - Bursa Teknik Üniversitesi",
-      "source": "Bursa Teknik Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVkRuNkJvRXpvM0hkcy1wLXBwYUd4VHFCUlBfbE9RNHo3bHdYZkFBeEwxREFGczFqQTFlMHQtV3A0cldManZObVdabTg0WDhYUjBpT2Q2TlB5OHU5cFVEZlZlWkU2YTdmT1BCOHdyTmNJX0ZlcVFuNnE5UWNucFcwQnQyT3FfbkZoWGRoWGc1YUE2OFljLWx2QTVwcnhxV0NsT2xQVTNfRl9MblRFbUdZ?oc=5",
-      "date": "Fri, 30 Oct 2026 10:49:11 GMT",
-      "summary": "BTÜ’lü Öğrenciler COP31’de Görev Alacak &nbsp;&nbsp; Bursa Teknik Üniversitesi",
-      "search_query": "site:btu.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:23.165506+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "60-70 puanla atama yapıyor. Bu bölümler 2026 KPSS ön lisanstan puan alanların yeni tercihi oluyor - SuperHaber",
-      "source": "SuperHaber",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEVZNjJyMF9fZloxR3JiSWJnNmUwbmVpaDhtM0VpdXhQN0Exd21DSldGdkNuTTc3OVVGS1JHMU1GV3V1Tm1GWVpGRlZKRDd5U05LSnVDYWNtbDVEU044bDVCdG1FS0hJTGpfMmZQVVJlejI4dmtPeVJwOFRmd2g0V3Q5dkU1bTd5S0hPcjFmZmw3RGJLem1VRkZYRUNYVXFfVGlIR0lrVmRzSTJUMnh4blc4Z0hQZ9IBuwFBVV95cUxPbXpqTHBMNy1fWm5fVFNqUXEtN3dmUHlJUnNkV3RiY2Z5RHc3aUFuMVZVY2ltUGRtY2N1Vk9DWVBrNVRqdjlfLXJENWRYdFA3Z2syZEN6V1pvaUdMN0g1LTNpMGl0aTJ2M1V3TEtjUzJGNlhxQmU1MDQ2WVNfRVZ3Mk9RYXluTG1HZlZLR2xSbWp3ckVPUU9SNDlOVXFnREdtSlMtQVl6emFJaTloblVTQXI5eDFfa1JzRGVB?oc=5",
-      "date": "Fri, 30 Oct 2026 08:46:17 GMT",
-      "search_query": "Bursa KPSS 67 puan personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEVZNjJyMF9fZloxR3JiSWJnNmUwbmVpaDhtM0VpdXhQN0Exd21DSldGdkNuTTc3OVVGS1JHMU1GV3V1Tm1GWVpGRlZKRDd5U05LSnVDYWNtbDVEU044bDVCdG1FS0hJTGpfMmZQVVJlejI4dmtPeVJwOFRmd2g0V3Q5dkU1bTd5S0hPcjFmZmw3RGJLem1VRkZYRUNYVXFfVGlIR0lrVmRzSTJUMnh4blc4Z0hQZ9IBuwFBVV95cUxPbXpqTHBMNy1fWm5fVFNqUXEtN3dmUHlJUnNkV3RiY2Z5RHc3aUFuMVZVY2ltUGRtY2N1Vk9DWVBrNVRqdjlfLXJENWRYdFA3Z2syZEN6V1pvaUdMN0g1LTNpMGl0aTJ2M1V3TEtjUzJGNlhxQmU1MDQ2WVNfRVZ3Mk9RYXluTG1HZlZLR2xSbWp3ckVPUU9SNDlOVXFnREdtSlMtQVl6emFJaTloblVTQXI5eDFfa1JzRGVB?oc=5\" target=\"_blank\">60-70 puanla atama yapıyor. Bu bölümler 2026 KPSS ön lisanstan puan alanların yeni tercihi oluyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SuperHaber</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Zabıta alımı: Zabıta Memuru KPSS ortaöğretim atama taban puanları 2026 - Kanal 3 Tv",
-      "source": "Kanal 3 Tv",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHY3NThPV0FSa0RwLXphY0JvWFYzSGpKT0NabzM2YmVNQk9iSTV0UTloUU9pQ3JEQkNuTlRSalM3WXVnalJiWnBwaFNRa3BRQlNTd25CUDJVQ3RLNTRwanBfajdDRlJmWkZqUFdCczQ5SGl1X1g1Q3NvSExkellJaHRXQUJxV0swaTNIVTNpQS02aUxJbGNTaHJQNTQ?oc=5",
-      "date": "Fri, 30 Oct 2026 08:31:57 GMT",
-      "search_query": "Bursa KPSS 67 puan personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHY3NThPV0FSa0RwLXphY0JvWFYzSGpKT0NabzM2YmVNQk9iSTV0UTloUU9pQ3JEQkNuTlRSalM3WXVnalJiWnBwaFNRa3BRQlNTd25CUDJVQ3RLNTRwanBfajdDRlJmWkZqUFdCczQ5SGl1X1g1Q3NvSExkellJaHRXQUJxV0swaTNIVTNpQS02aUxJbGNTaHJQNTQ?oc=5\" target=\"_blank\">Zabıta alımı: Zabıta Memuru KPSS ortaöğretim atama taban puanları 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kanal 3 Tv</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "İŞKUR Gençlik Programı Başvuruları Başladı - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3JHU2RhXzVMVW9OcjlYYUhrLTFRbTk2V293YWdZTXhTTlR5a1VHQWUwVWFHT01nX0FYVVRRUXI0X05ISDBrVXNvTU5XblZhMkl1SThuQi02MEh0a0Fxb0FmUlJBaG54elJYN2NSTGFpd0RkMFdqTzFPNlprOTBMOA?oc=5",
-      "date": "Fri, 30 Oct 2026 07:55:59 GMT",
-      "summary": "İŞKUR Gençlik Programı Başvuruları Başladı &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.794930+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "KPSS ön lisans sonuçları belli oldu! Adaylar puanlarını nasıl öğrenecek? - Nöbetçi Gazete",
-      "source": "Nöbetçi Gazete",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2d6WFYxMTZ6bi1VaGQ5ZVNPaWgwOWgtaElEOWxYNTg0UldkRFZ5Wm55dGdYXzZoVHpiczFNWDVqMXh0ZGpsWmgxTXF6ck5wVGZ3cXFyQ3k2eXU2eTJTOXFMN3E2V0JXYlhSUWE5Z2k4N0U5UlFzUEYxQXFTR3NlZk10b25ISDZBN2Y2REMtaHY1WFNaQ0RrZUVxZTNmd3Qxa2c?oc=5",
-      "date": "Fri, 30 Oct 2026 07:48:00 GMT",
-      "search_query": "Bursa ön lisans personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2d6WFYxMTZ6bi1VaGQ5ZVNPaWgwOWgtaElEOWxYNTg0UldkRFZ5Wm55dGdYXzZoVHpiczFNWDVqMXh0ZGpsWmgxTXF6ck5wVGZ3cXFyQ3k2eXU2eTJTOXFMN3E2V0JXYlhSUWE5Z2k4N0U5UlFzUEYxQXFTR3NlZk10b25ISDZBN2Y2REMtaHY1WFNaQ0RrZUVxZTNmd3Qxa2c?oc=5\" target=\"_blank\">KPSS ön lisans sonuçları belli oldu! Adaylar puanlarını nasıl öğrenecek?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nöbetçi Gazete</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "KPSS ÖNLİSANS ATAMA PUANLARI 2026 | KPSS Önlisans 50 puanla atama yapılır mı? 2026 KPSS Ön Lisans 50, 60, 70, 80 ve 90 puanla hangi kurumlara atama yapılıyor? - Yeni Asır",
-      "source": "Yeni Asır",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNTcyaHpjLUdHSTd2SjE0bG0zQmlZZkVuZDNrRU5zeEdKZHFrRjMxVVRpT3hCVndSOU1OaFV6emNYVGJwdW9lTEMwclNRTzIxV2NhR214cnNkbU9USk44dU1tSDctYTFlUk9JQ24wZ1V0SDE1b2p3a1FQNlNmMEpkTTNIZ0pWdmRzaHltOHE1eUJNZUtUQ2ExRW9paVEtSHNyaXBscWJQNVZTcVRjOGZ2RXhMUlQzVF9pNjhGUDZxWUs1RkdGQTAwTDZGS24yNEtHM0lPNTFKM3hYdlM4VlpSbzFhZFJoazNhTTdtVEEtQTdpOXFNY3Fqc0VSLWtJdXRPQ3l6RWZJdlViSWtsUWJ3TUd3azVyYndyYmpnYnVZTXVGdw?oc=5",
-      "date": "Fri, 30 Oct 2026 07:42:28 GMT",
-      "search_query": "Bursa ön lisans personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxQNTcyaHpjLUdHSTd2SjE0bG0zQmlZZkVuZDNrRU5zeEdKZHFrRjMxVVRpT3hCVndSOU1OaFV6emNYVGJwdW9lTEMwclNRTzIxV2NhR214cnNkbU9USk44dU1tSDctYTFlUk9JQ24wZ1V0SDE1b2p3a1FQNlNmMEpkTTNIZ0pWdmRzaHltOHE1eUJNZUtUQ2ExRW9paVEtSHNyaXBscWJQNVZTcVRjOGZ2RXhMUlQzVF9pNjhGUDZxWUs1RkdGQTAwTDZGS24yNEtHM0lPNTFKM3hYdlM4VlpSbzFhZFJoazNhTTdtVEEtQTdpOXFNY3Fqc0VSLWtJdXRPQ3l6RWZJdlViSWtsUWJ3TUd3azVyYndyYmpnYnVZTXVGdw?oc=5\" target=\"_blank\">KPSS ÖNLİSANS ATAMA PUANLARI 2026 | KPSS Önlisans 50 puanla atama yapılır mı? 2026 KPSS Ön Lisans 50, 60, 70, 80 ve 90 puanla hangi kurumlara atama yapılıyor?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Asır</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "KPSS ÖN LİSANS ATAMA TABAN PUANLARI 2026! KPSS ön lisans en düşük ve en yüksek atama puanı kaç? - Yeni Şafak",
-      "source": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeWh2VmxmcWl5ck1Kd2FiM1I5TXFXb0hzaFl1YUtCNEVoTzB6UlFMcFVTaWozQVVEUXpuc3I2OE14ckpBOTlOcW5nOFVhNE5sY0RYeURzOXFZV3N5RUhlQmlzTjZIWjFHM2xjWVVDai1hSFZ1MTNMdl82ZndDRk1BS01pM21tZnJSWWZLMmNBWC1YN0ZwUlJfQ1FjLUx6aG0wMnZVNFAxM21ScEJUS21salJLaXYxZldHWFN4UFlqTDlFY0h2VzRtMDhzdzM0aFNuZkJoTTNxQQ?oc=5",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "search_query": "Bursa ön lisans personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeWh2VmxmcWl5ck1Kd2FiM1I5TXFXb0hzaFl1YUtCNEVoTzB6UlFMcFVTaWozQVVEUXpuc3I2OE14ckpBOTlOcW5nOFVhNE5sY0RYeURzOXFZV3N5RUhlQmlzTjZIWjFHM2xjWVVDai1hSFZ1MTNMdl82ZndDRk1BS01pM21tZnJSWWZLMmNBWC1YN0ZwUlJfQ1FjLUx6aG0wMnZVNFAxM21ScEJUS21salJLaXYxZldHWFN4UFlqTDlFY0h2VzRtMDhzdzM0aFNuZkJoTTNxQQ?oc=5\" target=\"_blank\">KPSS ÖN LİSANS ATAMA TABAN PUANLARI 2026! KPSS ön lisans en düşük ve en yüksek atama puanı kaç?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "KPSS ön lisans sonuçları son dakika! KPSS 2026 ön lisans sonuçları sorgulama ekranı sonuc.osym.gov.tr - Yeni Şafak",
-      "source": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXZXNW91WndWNW1OcWhHQnJ1d1hpOFEyU284SVFvREdicG1QcktMNEJ0aVd0Rlh3NEIzQk5oTk0xbWl1cWxlVG4yYWFqbWY4S2JyM3phbF9xckxWbXJ1a3Z1cDBUUGEwaEMzVWxWRno4TlBJWGhlVmNKUEh4V1F5VjZuSW9aOFpTS2NVXzc3MEk1S2NWUGxKb28xYTE5NWQyX1VwQ0pGcFo3eFJHeEp5SlVZa1F3UU5VQXZCYmJzVFdvUmxsenJfR1R4YjRrQWRFcHNhNWU2UkdCQS1k?oc=5",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "search_query": "Bursa ön lisans personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXZXNW91WndWNW1OcWhHQnJ1d1hpOFEyU284SVFvREdicG1QcktMNEJ0aVd0Rlh3NEIzQk5oTk0xbWl1cWxlVG4yYWFqbWY4S2JyM3phbF9xckxWbXJ1a3Z1cDBUUGEwaEMzVWxWRno4TlBJWGhlVmNKUEh4V1F5VjZuSW9aOFpTS2NVXzc3MEk1S2NWUGxKb28xYTE5NWQyX1VwQ0pGcFo3eFJHeEp5SlVZa1F3UU5VQXZCYmJzVFdvUmxsenJfR1R4YjRrQWRFcHNhNWU2UkdCQS1k?oc=5\" target=\"_blank\">KPSS ön lisans sonuçları son dakika! KPSS 2026 ön lisans sonuçları sorgulama ekranı sonuc.osym.gov.tr</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Ön lisans KPSS 60-69 puanla hangi kurumlara girilebilir? - Gazete Gerçek",
-      "source": "Gazete Gerçek",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLU5kNXVQLXM0Vnh3ZjFHYm9QY3dXaVFoSGJDcjJyZGs1TmN2aUpCWjhJTVdLaE8zSWpheTZ5SC1YcTVzNGpmSnc1X2ZvaTNwdUp3ZUdTc1I3b2VzTGNnbWgwVElsa1dRek85ZEtsQ0ZBQTBIVFZRV090V0pnV0ZaVExaTUdZeTRHYks3VEpMdXJqNWp2OVBPQThn?oc=5",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "search_query": "Bursa KPSS 67 puan personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNLU5kNXVQLXM0Vnh3ZjFHYm9QY3dXaVFoSGJDcjJyZGs1TmN2aUpCWjhJTVdLaE8zSWpheTZ5SC1YcTVzNGpmSnc1X2ZvaTNwdUp3ZUdTc1I3b2VzTGNnbWgwVElsa1dRek85ZEtsQ0ZBQTBIVFZRV090V0pnV0ZaVExaTUdZeTRHYks3VEpMdXJqNWp2OVBPQThn?oc=5\" target=\"_blank\">Ön lisans KPSS 60-69 puanla hangi kurumlara girilebilir?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gazete Gerçek</font>",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "KPSS P93 şartı ilanın metninde doğrulanmalı"
