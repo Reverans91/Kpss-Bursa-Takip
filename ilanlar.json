@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T12:48:27.104431+00:00",
+  "updated_at": "2026-11-29T18:39:02.627819+00:00",
   "source": "Google News RSS",
-  "total_jobs": 124,
+  "total_jobs": 122,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1787,30 +1787,6 @@
       "match_status": "Şartları kontrol et",
       "warnings": [
         "67 puan şartı/alt sınırı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Sağlık Bakanlığı 2026 temizlik personeli alımı! 38 bin personel alımı, İŞKUR başvuru şartları, KPSS ve kura tarihi - Milli Gazete",
-      "source": "Milli Gazete",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkdUZGtRX0ZDOTFfYmVmeHpqUjFzTkVUejB3NjdPNlk4Y0N4OUtjN3hURE5qYmpHOTVvUTR6NnlpQWg1NUdSWC00WHpjVFBpV0VCODZZMlQzR1JrNS1QNVdBUTN5SG1UaEp5aWM4azhwd1dxZjFXU3p3N01tYVlxaGFyUEc2ZHpQcDNiekQ0N2VJM3Jjd0ZxWFYyWWphMWZXRXRqNGtZeUk1V0JKZDZwaldRUk5GQVhYVkdhbUJlN3VQUkxnQzltVTlFUWFfZTFQMEQ5eTNrT3BQUQ?oc=5",
-      "date": "Fri, 30 Oct 2026 13:08:00 GMT",
-      "search_query": "Bursa kamu işçi alımı İŞKUR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkdUZGtRX0ZDOTFfYmVmeHpqUjFzTkVUejB3NjdPNlk4Y0N4OUtjN3hURE5qYmpHOTVvUTR6NnlpQWg1NUdSWC00WHpjVFBpV0VCODZZMlQzR1JrNS1QNVdBUTN5SG1UaEp5aWM4azhwd1dxZjFXU3p3N01tYVlxaGFyUEc2ZHpQcDNiekQ0N2VJM3Jjd0ZxWFYyWWphMWZXRXRqNGtZeUk1V0JKZDZwaldRUk5GQVhYVkdhbUJlN3VQUkxnQzltVTlFUWFfZTFQMEQ5eTNrT3BQUQ?oc=5\" target=\"_blank\">Sağlık Bakanlığı 2026 temizlik personeli alımı! 38 bin personel alımı, İŞKUR başvuru şartları, KPSS ve kura tarihi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Milli Gazete</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "KPSS 60 PUAN VE ÜZERİ İLE MEMUR ALIMI YAPAN KURUMLAR, KADROLAR | Özgün Haberler - Yeni Şafak",
-      "source": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUxzSE00UktxZVhoRmhQc21qbzJYMDF2T0g0VDZXT1NrOXhyRWJIRlY3ekJmRGFDVkREYVBna2ZrNUJjeFV1TzMxXzFpRUhlbnRZNVVpYjJRNi1WdnRNb3NVOFFMSzJ0MVVLUjk2RWM2anFBajN1ZWJSSkUzaThYbWFQZk1GbVBZSzB4NEdlT2xYYmJYSE5WNHI3dS1sM1FNN0diejNNanMtZG9M?oc=5",
-      "date": "Fri, 30 Oct 2026 12:48:38 GMT",
-      "search_query": "Bursa memur alımı KPSS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUxzSE00UktxZVhoRmhQc21qbzJYMDF2T0g0VDZXT1NrOXhyRWJIRlY3ekJmRGFDVkREYVBna2ZrNUJjeFV1TzMxXzFpRUhlbnRZNVVpYjJRNi1WdnRNb3NVOFFMSzJ0MVVLUjk2RWM2anFBajN1ZWJSSkUzaThYbWFQZk1GbVBZSzB4NEdlT2xYYmJYSE5WNHI3dS1sM1FNN0diejNNanMtZG9M?oc=5\" target=\"_blank\">KPSS 60 PUAN VE ÜZERİ İLE MEMUR ALIMI YAPAN KURUMLAR, KADROLAR | Özgün Haberler</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
         "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     },
