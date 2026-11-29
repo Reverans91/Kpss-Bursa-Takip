@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T00:43:50.668650+00:00",
+  "updated_at": "2026-11-29T06:54:31.157119+00:00",
   "source": "Google News RSS",
-  "total_jobs": 135,
+  "total_jobs": 133,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1935,30 +1935,6 @@
       "date": "Fri, 30 Oct 2026 07:00:00 GMT",
       "search_query": "Bursa KPSS 67 puan personel alımı",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNLU5kNXVQLXM0Vnh3ZjFHYm9QY3dXaVFoSGJDcjJyZGs1TmN2aUpCWjhJTVdLaE8zSWpheTZ5SC1YcTVzNGpmSnc1X2ZvaTNwdUp3ZUdTc1I3b2VzTGNnbWgwVElsa1dRek85ZEtsQ0ZBQTBIVFZRV090V0pnV0ZaVExaTUdZeTRHYks3VEpMdXJqNWp2OVBPQThn?oc=5\" target=\"_blank\">Ön lisans KPSS 60-69 puanla hangi kurumlara girilebilir?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gazete Gerçek</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "KPSS Ön Lisans 50-65 puanla nereye girilir? Düşük puanlı memur alımı - Kanal 3 Tv",
-      "source": "Kanal 3 Tv",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcG00T1EtaXRRSmFPTFlZWE1NRHJiZTBQNURjZVpJa3ZLMVFwOE1nYVpoMXlJc2RRdmdQdExQcHc0OUpTdGhuT3VVZGc5blVTR2FsNkxtRFRCM2VXOUtNTXkxc01PSTRkQTMzbzJYNlF4QVZFSTA5LWM4bnpyb0xqNjdpVWtvT2Vrc2ZJcmZROFljUnhEbXdob1JB?oc=5",
-      "date": "Fri, 30 Oct 2026 06:36:14 GMT",
-      "search_query": "Bursa memur alımı KPSS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOcG00T1EtaXRRSmFPTFlZWE1NRHJiZTBQNURjZVpJa3ZLMVFwOE1nYVpoMXlJc2RRdmdQdExQcHc0OUpTdGhuT3VVZGc5blVTR2FsNkxtRFRCM2VXOUtNTXkxc01PSTRkQTMzbzJYNlF4QVZFSTA5LWM4bnpyb0xqNjdpVWtvT2Vrc2ZJcmZROFljUnhEbXdob1JB?oc=5\" target=\"_blank\">KPSS Ön Lisans 50-65 puanla nereye girilir? Düşük puanlı memur alımı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kanal 3 Tv</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Ön lisans KPSS puanına göre memur alımı! 50-95 arası adaylar nereye başvurabilir? - Afyon Ana Haber",
-      "source": "Afyon Ana Haber",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmlsMVdVUzU0cmlKc3AyekhJZThaNWJacEt6VVRYVXZpX0p1eGJPaUlTSUptRFZHaV9nY29BczlhcUhJRzU0bEVRVDV3WVhlN3hXWmllYTlDMmF3aGtRaDlIZ3Vqa05ieV9iaTNmWmU1T2pUV2F0M202aTJPWWpUNWJIeTNZTS1rS2N2VjNSWFQ3WW1DaHVGWWdnWVVfdUhzdkRpLVlvTHNRQnJQelFfVkRfLUpMSzNvVFNTQjZPc3ZLWUpQbl84NlNjVkY4bkpvV0owWQ?oc=5",
-      "date": "Fri, 30 Oct 2026 03:55:00 GMT",
-      "search_query": "Bursa memur alımı KPSS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmlsMVdVUzU0cmlKc3AyekhJZThaNWJacEt6VVRYVXZpX0p1eGJPaUlTSUptRFZHaV9nY29BczlhcUhJRzU0bEVRVDV3WVhlN3hXWmllYTlDMmF3aGtRaDlIZ3Vqa05ieV9iaTNmWmU1T2pUV2F0M202aTJPWWpUNWJIeTNZTS1rS2N2VjNSWFQ3WW1DaHVGWWdnWVVfdUhzdkRpLVlvTHNRQnJQelFfVkRfLUpMSzNvVFNTQjZPc3ZLWUpQbl84NlNjVkY4bkpvV0owWQ?oc=5\" target=\"_blank\">Ön lisans KPSS puanına göre memur alımı! 50-95 arası adaylar nereye başvurabilir?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Afyon Ana Haber</font>",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "KPSS P93 şartı ilanın metninde doğrulanmalı"
