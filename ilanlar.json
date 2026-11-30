@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T00:50:23.781978+00:00",
+  "updated_at": "2026-11-30T07:15:22.158505+00:00",
   "source": "Google News RSS",
-  "total_jobs": 122,
+  "total_jobs": 121,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1269,27 +1269,6 @@
       "summary": "&nbsp;&nbsp; Bursa Teknik Üniversitesi",
       "search_query": "site:btu.edu.tr personel alımı",
       "first_seen": "2026-11-07T16:15:23.165677+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Belediye başkanının babası da gözaltındaydı! 39 kişi tutuklandı - Bursada Bugün",
-      "source": "Bursada Bugün",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeTQyTEt1NVhLaUpOQnVxZ2ZuNld5RWFUQVlRUVoycEdhb3h5TDBuZFphbkZwTmdEcllwZkNoOFdyeVJyZUctR3NuSUk1ODBIS0Z0YXEyTGh0R1U3UWl5SHgwcTBYR2hxcjhQcHd1QjlqS0hCbDd1cTNrTDJ5T0daaFhQLUhHVlpib1djMDVVS1JzNnJXeTk1cWNFMklLeXBGaGNCXzJPWWhlTjRQQUFr0gGyAUFVX3lxTFBRWjBFVm1MNE5XWkJwTENoUG1ialJ3XzhOb2hBX0F2M2RWOWpjdnRPNjVDMnpoUDhHT2tHQzFwa1luLWp6ZE15MmxGQWNhdVZiM3NDNXo0LUJRYXVXTE14NEU3ZUZNVjZpMFlEeHczWi0tdVBoWmh6VjZHdkdCbVkyS2xfMzhLbXRBQmtmQ05LbW1uOWZleHVaVW9aSVQtLXJuRHhuQXFYejJra1d3bHU0Tnc?oc=5",
-      "date": "Sat, 31 Oct 2026 07:02:00 GMT",
-      "summary": "Belediye başkanının babası da gözaltındaydı! 39 kişi tutuklandı &nbsp;&nbsp; Bursada Bugün",
-      "search_query": "Bursa belediye personel alımı",
-      "first_seen": "2026-11-07T16:15:17.288329+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
