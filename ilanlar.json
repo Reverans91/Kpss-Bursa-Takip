@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T12:59:01.140209+00:00",
+  "updated_at": "2026-11-30T18:55:39.782711+00:00",
   "source": "Google News RSS",
-  "total_jobs": 120,
+  "total_jobs": 119,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1247,18 +1247,6 @@
       ],
       "match_reasons": [
         "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "KPSS puanı olanlar dikkat: Çok sayıda kurum için memur alımı süreci başladı - Kamudanhaber",
-      "source": "Kamudanhaber",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTA4WFRSbmJ6b1k1U0daaFI5UzJqb2pPX3Z2VEJURThlQnVQV2RIQnhydjRfX2s3Smt5UlFWcmN2a3NxUmFVQkx1TUh1dFUxdUJDTHZ6X0ZIdl81TGZuQ3FIWV9jTzJKQmM3NlRTZ3Bub2hyYXN4NG9QblY1UXZPcU5BLXJ2T3pkUi1xbkx0bFBRX1NlUkRkZkdBMkJBY1Z3Z0tzd0Zn?oc=5",
-      "date": "Sat, 31 Oct 2026 13:42:00 GMT",
-      "search_query": "Bursa memur alımı KPSS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTA4WFRSbmJ6b1k1U0daaFI5UzJqb2pPX3Z2VEJURThlQnVQV2RIQnhydjRfX2s3Smt5UlFWcmN2a3NxUmFVQkx1TUh1dFUxdUJDTHZ6X0ZIdl81TGZuQ3FIWV9jTzJKQmM3NlRTZ3Bub2hyYXN4NG9QblY1UXZPcU5BLXJ2T3pkUi1xbkx0bFBRX1NlUkRkZkdBMkJBY1Z3Z0tzd0Zn?oc=5\" target=\"_blank\">KPSS puanı olanlar dikkat: Çok sayıda kurum için memur alımı süreci başladı</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kamudanhaber</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     },
     {
