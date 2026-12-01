@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T08:11:14.624309+00:00",
+  "updated_at": "2026-12-01T13:53:43.314577+00:00",
   "source": "Google News RSS",
-  "total_jobs": 118,
+  "total_jobs": 116,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1202,31 +1202,6 @@
       ],
       "match_reasons": [
         "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "ING Bank Farklı Pozisyonlar İçin 26 Personel Alımı Gerçekleştiriyor - Bankacıyım",
-      "source": "Bankacıyım",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ19kSElaaG1ZaXBtR2ZzNzdtdG50b3J6Q1lmNkZxd1djalFRclJWREFYZnFkUzNpOU0tUEtDOWt6eFBGYTdvek4xejE3NVVIOFVXZkJMQ2F2X0tzbXBZaDBFS1NwMWtyVUk1U0duVVA3WTEzd1hjZXZtWGxPSEE0TGJKSGlnbFZncm9mVG1VNWZEcTJGVF81cDY3eHVUMkNZSG5jeE9NY0ptNTZVSnhURQ?oc=5",
-      "date": "Sun, 01 Nov 2026 13:51:00 GMT",
-      "search_query": "Bursa İşletme Yönetimi mezunu personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ19kSElaaG1ZaXBtR2ZzNzdtdG50b3J6Q1lmNkZxd1djalFRclJWREFYZnFkUzNpOU0tUEtDOWt6eFBGYTdvek4xejE3NVVIOFVXZkJMQ2F2X0tzbXBZaDBFS1NwMWtyVUk1U0duVVA3WTEzd1hjZXZtWGxPSEE0TGJKSGlnbFZncm9mVG1VNWZEcTJGVF81cDY3eHVUMkNZSG5jeE9NY0ptNTZVSnhURQ?oc=5\" target=\"_blank\">ING Bank Farklı Pozisyonlar İçin 26 Personel Alımı Gerçekleştiriyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bankacıyım</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Hastane çalışanlarına otelcilik eğitimi - Haber 7",
-      "source": "Haber 7",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnFzYnRIc1J1Y3o1SW1nZ2N6dXNCUEs4MkhhU092cjdCWXptblNnZUNpVl9qd3dkNVVPZzVjR3FMbFFySVFLY3J3ZGN1ZW9aNUE4S3VRMEc5QXdyRnNZRHFMZFdaOUx6cFd4UDhjOFA4RlItRzVldHN6OHdUbDVCMXdmSi1CZGtj?oc=5",
-      "date": "Sun, 01 Nov 2026 12:02:00 GMT",
-      "search_query": "Bursa Halk Eğitim sertifika kamu alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnFzYnRIc1J1Y3o1SW1nZ2N6dXNCUEs4MkhhU092cjdCWXptblNnZUNpVl9qd3dkNVVPZzVjR3FMbFFySVFLY3J3ZGN1ZW9aNUE4S3VRMEc5QXdyRnNZRHFMZFdaOUx6cFd4UDhjOFA4RlItRzVldHN6OHdUbDVCMXdmSi1CZGtj?oc=5\" target=\"_blank\">Hastane çalışanlarına otelcilik eğitimi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Haber 7</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     },
     {
