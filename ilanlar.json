@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T08:05:32.885798+00:00",
+  "updated_at": "2026-12-02T13:51:11.020840+00:00",
   "source": "Google News RSS",
-  "total_jobs": 110,
+  "total_jobs": 102,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1471,124 +1471,6 @@
       ],
       "match_reasons": [
         "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Mersin’de iş arayanlara müjde! Kültür Bakanlığı personel alıyor - İmece Gazetesi",
-      "source": "İmece Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUszRjA2cTdndmt5WFd5YnZLMl8yQ0RTdGRsN0hWakxvNm8yNTY4UHBFTTRDclBkSDViaU53dnpTQU9pWTZCbW9SX0dlcnQ1OW05NHN2am1TRmdHd2xCejJPR3E1TjlyNzdoQTVKWFRKMmpDRGpwNFY2bkl1Zmx6WTZndnMxQk05aFladGtHVjdqY1ZTbVVKWUdTZnZDSV9FSmkzN1IxXy16UQ?oc=5",
-      "date": "Mon, 02 Nov 2026 12:55:00 GMT",
-      "search_query": "Bursa KPSS 67 puan personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUszRjA2cTdndmt5WFd5YnZLMl8yQ0RTdGRsN0hWakxvNm8yNTY4UHBFTTRDclBkSDViaU53dnpTQU9pWTZCbW9SX0dlcnQ1OW05NHN2am1TRmdHd2xCejJPR3E1TjlyNzdoQTVKWFRKMmpDRGpwNFY2bkl1Zmx6WTZndnMxQk05aFladGtHVjdqY1ZTbVVKWUdTZnZDSV9FSmkzN1IxXy16UQ?oc=5\" target=\"_blank\">Mersin’de iş arayanlara müjde! Kültür Bakanlığı personel alıyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">İmece Gazetesi</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Köfteci Yusuf’un personel ilanında dikkat çeken detaylar: İşte aranan kadrolar ve maaş - Bursavar",
-      "source": "Bursavar",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWm5yQ2lsdXdsUUViRUpKTXVsV3pGanJDQ1hhSEt2TVU4QmZ0UGY5NUplNTNMdHJOWEVPS0laeDRreEdhVnFfdkVFV1d5bzEwc1RvZ1hna0VJRktGU09UY2N3akViRWZITWl3RElZT1NDcXRwQURkbjFwcHUxY3o4OVBhV0JUR1ZydHlPbXFYblpyOEo1eDlSZ0l4QzBLQmRyTUxzMFh4YU9CSjl3czUyUDA0c2JoYWJoVUFyb3BmcXhZQdIBxwFBVV95cUxQOVZkcDdlWXdQSmtsSk9NQXQwejhsX05Demg0cVhEbDVRNU5uUmdfVHNNWlNEYkx1NXFFa0VPcDFqWXV0eGt3ajNfaFEtaENDa0s1UkVjRzRGNEF2VUVPRUpIUi1nTW5oYmR0UXlzMUpSelNtazYySXhGaEJzTFpJZjRONWRmSEVMbTd2b1dVQm53SmJRWXZfU2FOZ05SMlAwRGdSb0pQMUIzLU5XR3VWc2Vzc2JsaENVY0lJcWdTUE50R2tmR21N?oc=5",
-      "date": "Mon, 02 Nov 2026 12:06:00 GMT",
-      "summary": "Köfteci Yusuf’un personel ilanında dikkat çeken detaylar: İşte aranan kadrolar ve maaş &nbsp;&nbsp; Bursavar",
-      "search_query": "Bursa servis rehber personeli kamu alımı",
-      "first_seen": "2026-11-07T16:15:21.150496+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "JANDARMA 30 MEMUR ALIMI BAŞLADI! 2026 Jandarma memur alımı başvurusu nasıl yapılır, şartları neler? KPSS 60 puan ve başvuru kılavuzu - Gazete Vatan",
-      "source": "Gazete Vatan",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaUVmZkwxRUNmd01HOUJJWmRqVjdKajZuZ2Fxb2t4U3pTX2w3aUNrVU81d3RnODNHQkt6YjlsM21pWjZvYklGc2duTVdxT0F2eFFkNEdoMXBobVB0Y05IX1pUUVlocVRkbHR4S2FmNkthNWgxWC1JeUVBdms5QzBoVGJFamo2ZTBsVVJCUUpVQk4zeVFFZ1ZENzFXTFlSZ2t1SVBlSGJSY1IyX2FrNy1hV01zejRwbjBveW9iSXNfS2FPWGVfcmpYTHAwTkEyY3BpVnJKSGd4OGlBa3JrM0c3ME0wOVQxVWs2R19yNTZOdU9XYTBUM3NVSC15U0UwQW8zcWc?oc=5",
-      "date": "Mon, 02 Nov 2026 11:47:00 GMT",
-      "search_query": "Bursa memur alımı KPSS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxOaUVmZkwxRUNmd01HOUJJWmRqVjdKajZuZ2Fxb2t4U3pTX2w3aUNrVU81d3RnODNHQkt6YjlsM21pWjZvYklGc2duTVdxT0F2eFFkNEdoMXBobVB0Y05IX1pUUVlocVRkbHR4S2FmNkthNWgxWC1JeUVBdms5QzBoVGJFamo2ZTBsVVJCUUpVQk4zeVFFZ1ZENzFXTFlSZ2t1SVBlSGJSY1IyX2FrNy1hV01zejRwbjBveW9iSXNfS2FPWGVfcmpYTHAwTkEyY3BpVnJKSGd4OGlBa3JrM0c3ME0wOVQxVWs2R19yNTZOdU9XYTBUM3NVSC15U0UwQW8zcWc?oc=5\" target=\"_blank\">JANDARMA 30 MEMUR ALIMI BAŞLADI! 2026 Jandarma memur alımı başvurusu nasıl yapılır, şartları neler? KPSS 60 puan ve başvuru kılavuzu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gazete Vatan</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Sağlık Bakanlığı sürekli işçi alımı 2026! Başvurular ne zaman açılacak, kimler başvurabilir, 40 yaş şartı olacak mı? - Milli Gazete",
-      "source": "Milli Gazete",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOXFfbEdQeXdyQ3BvaEJHUVgxWXFZU3Rud3FwNVJ6b2hsYlpCZlR0bzdndXg5ZjBTQTdLVFU1RXZOMGRPaFRJSDN6dWFYRG03aGtSSU4tYnlNeXB5V1I5ZjFSaUlyS3BmNDZaUlhrY2ZwczdCUVpLeHlKWTg0Z0l6T2YtcnpZd1ZCaV9GLXNvekwtUml6aG5FUTd0Y2owWnhOcXk3QkZzN1cwWkpRRnoyS1dwZnFlY0hBdHkwMTVEWElGOXRudElpVWIzazVhRGR6dnNUaEs0M0Zucm8?oc=5",
-      "date": "Mon, 02 Nov 2026 11:46:00 GMT",
-      "search_query": "Bursa kamu işçi alımı İŞKUR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOXFfbEdQeXdyQ3BvaEJHUVgxWXFZU3Rud3FwNVJ6b2hsYlpCZlR0bzdndXg5ZjBTQTdLVFU1RXZOMGRPaFRJSDN6dWFYRG03aGtSSU4tYnlNeXB5V1I5ZjFSaUlyS3BmNDZaUlhrY2ZwczdCUVpLeHlKWTg0Z0l6T2YtcnpZd1ZCaV9GLXNvekwtUml6aG5FUTd0Y2owWnhOcXk3QkZzN1cwWkpRRnoyS1dwZnFlY0hBdHkwMTVEWElGOXRudElpVWIzazVhRGR6dnNUaEs0M0Zucm8?oc=5\" target=\"_blank\">Sağlık Bakanlığı sürekli işçi alımı 2026! Başvurular ne zaman açılacak, kimler başvurabilir, 40 yaş şartı olacak mı?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Milli Gazete</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Köfteci Yusuf'un iş ilanı sosyal medyada gündem yarattı! - Bursada Bugün",
-      "source": "Bursada Bugün",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjZ6eFNoQm1NaGcxamZ1eExoWWNWOXJtTU9YS1FtLTdSd1NyYk5TNTktbHdVTUtvSkNNejVRcjdFSUdTX1l2RjZCY0hHb1FOS2dtRGJaSmlhalVhY0lNQk5WMkYxR2RXeF9QTnVLQnNpb0lWR21RdE5tMHczd1VweHdhblJxRzlzM1ZtRWdiQmhVRE1Fd01JanpVNXdmWjJ1bDRKaVh30gGoAUFVX3lxTE1qMEJRWW1faFhxUFh0VnRvNkg0X2xTLVRkTWNpbHM3dTl5N1dYaWtLMnhCUW9odnFGTTJwUGI5NGlQNTFkTklxbkdLajZHZjNoOWQ4bUtxdENnTkJGQnJmclMyQ3NLZlZxV1ZwMVNiNnRLTEdNRHIxSUs0bWJqNWpJUS0ybVVJVkxqVEh2MzI1ZU5RR0dnRHYxekFJLVhSNnl1NEhKRU12eQ?oc=5",
-      "date": "Mon, 02 Nov 2026 11:25:00 GMT",
-      "summary": "Köfteci Yusuf'un iş ilanı sosyal medyada gündem yarattı! &nbsp;&nbsp; Bursada Bugün",
-      "search_query": "Bursa belediye personel alımı",
-      "first_seen": "2026-11-07T16:15:17.288219+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Kültür ve Turizm Bakanlığı 162 Kütüphaneci Alımında Başvurular Başladı: 67 İlin Kontenjanı ve KPSS... - Kamu Personeli Alımı",
-      "source": "Kamu Personeli Alımı",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeDBpcmx4MUJZdnM3Mkt0Z2dEMWtpRlhRMEhXQzM3aWNBY3Zfb0Z2eGpZc0lCM3FMRzR2WTdrUG14djRUZEhwaTdZUko0RlBELVd3MTIxLTVxWnV1bkFHYm8zZWpKMk9pd0FtY1VOcFo5WDdzcHFiMHZIMl9QeUZnSm9kVnBCNGU4TmNydWpBS0Ffb2J2b05hajhzWkhZRXc0TXlzRGtzTXFwTm10VDl3TzFQQ3VyNU9EWDBOctIBzAFBVV95cUxNVklza05CUXB3MmJDMlhQZ2hjRHNMNHdpMkRBbnFOM1Z3VzNEdkVsX0xjWGhLUkRPWXN2RTUyQ1B5UTk1b2M3VnR1SkNNR3hkUnNxOTVITDdod3N4cTVTdUswTWZoUzBtSkMtelZmMEszUy1ybW5aMy1nVm9kaU04dWhLOXpoTEpkVGZiakljY2xKTXlRS3dENUF2RWUwNlBaa25IdU5nNkkxXzViQ0FRZndVRkEweThYeEI5eEdMMVROcFhOc3JSenYyQnc?oc=5",
-      "date": "Mon, 02 Nov 2026 09:13:00 GMT",
-      "search_query": "Bursa KPSS 67 puan personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQeDBpcmx4MUJZdnM3Mkt0Z2dEMWtpRlhRMEhXQzM3aWNBY3Zfb0Z2eGpZc0lCM3FMRzR2WTdrUG14djRUZEhwaTdZUko0RlBELVd3MTIxLTVxWnV1bkFHYm8zZWpKMk9pd0FtY1VOcFo5WDdzcHFiMHZIMl9QeUZnSm9kVnBCNGU4TmNydWpBS0Ffb2J2b05hajhzWkhZRXc0TXlzRGtzTXFwTm10VDl3TzFQQ3VyNU9EWDBOctIBzAFBVV95cUxNVklza05CUXB3MmJDMlhQZ2hjRHNMNHdpMkRBbnFOM1Z3VzNEdkVsX0xjWGhLUkRPWXN2RTUyQ1B5UTk1b2M3VnR1SkNNR3hkUnNxOTVITDdod3N4cTVTdUswTWZoUzBtSkMtelZmMEszUy1ybW5aMy1nVm9kaU04dWhLOXpoTEpkVGZiakljY2xKTXlRS3dENUF2RWUwNlBaa25IdU5nNkkxXzViQ0FRZndVRkEweThYeEI5eEdMMVROcFhOc3JSenYyQnc?oc=5\" target=\"_blank\">Kültür ve Turizm Bakanlığı 162 Kütüphaneci Alımında Başvurular Başladı: 67 İlin Kontenjanı ve KPSS...</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kamu Personeli Alımı</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "67 puan şartı/alt sınırı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Yükseköğretim Kurulu 35 Sözleşmeli Personel Alımında Yedek Liste Duyurusu - Haberizma",
-      "source": "Haberizma",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2ZRY2dfdllzbUM1Qm9XdkRMMklJZS1mNzVQRTJhdE8wRW96YV9IRkhOdEZVS2xuSzM4UDFaT0hpelB6dWtYQUNGeEdSYWc1aWZxcXdIY0pOdlRPUG91SjFZQXdGRW9kNFJYYkxMVWhMeXZ4Xzg0NlRNOWlMVFA4VEo5a2lsS0IySldjOTAyZ2lkREktdnRhUzZRTXJrQkQ5Qmc?oc=5",
-      "date": "Mon, 02 Nov 2026 08:58:56 GMT",
-      "search_query": "Bursa sözleşmeli personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2ZRY2dfdllzbUM1Qm9XdkRMMklJZS1mNzVQRTJhdE8wRW96YV9IRkhOdEZVS2xuSzM4UDFaT0hpelB6dWtYQUNGeEdSYWc1aWZxcXdIY0pOdlRPUG91SjFZQXdGRW9kNFJYYkxMVWhMeXZ4Xzg0NlRNOWlMVFA4VEo5a2lsS0IySldjOTAyZ2lkREktdnRhUzZRTXJrQkQ5Qmc?oc=5\" target=\"_blank\">Yükseköğretim Kurulu 35 Sözleşmeli Personel Alımında Yedek Liste Duyurusu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Haberizma</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "İŞKUR Belediyelere Sınavsız Personel Alıyor: Kahramanmaraş Dahil 33 İlde Başvurular Başladı! - Kanal 46",
-      "source": "Kanal 46",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTJMUFFLS2VWTWVmT0RfV25odTl3a2Z4SHBuQ29oUllnUndGb3ZGd1pHU0NxOWJIYUJyWW1CXzUwTDJ0RTgzY1hFcUtLSTRxTHREdE9BR1VHeTJSRE9Yd2h0UDNoUnNyVE5GLVhqMFZVaGJia1JqOGFQU0ZkRVIxQURkZGJRT3hJRm11Ri1mZlJ4dzBFY3dfc1NhQXJ3Nmlla0FtbTE5ampuZVRaQ0pWZU5OejY?oc=5",
-      "date": "Mon, 02 Nov 2026 08:22:00 GMT",
-      "search_query": "Bursa kamu işçi alımı İŞKUR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTJMUFFLS2VWTWVmT0RfV25odTl3a2Z4SHBuQ29oUllnUndGb3ZGd1pHU0NxOWJIYUJyWW1CXzUwTDJ0RTgzY1hFcUtLSTRxTHREdE9BR1VHeTJSRE9Yd2h0UDNoUnNyVE5GLVhqMFZVaGJia1JqOGFQU0ZkRVIxQURkZGJRT3hJRm11Ri1mZlJ4dzBFY3dfc1NhQXJ3Nmlla0FtbTE5ampuZVRaQ0pWZU5OejY?oc=5\" target=\"_blank\">İŞKUR Belediyelere Sınavsız Personel Alıyor: Kahramanmaraş Dahil 33 İlde Başvurular Başladı!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kanal 46</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     },
     {
