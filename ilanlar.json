@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T01:38:47.599029+00:00",
+  "updated_at": "2026-12-02T08:05:32.885798+00:00",
   "source": "Google News RSS",
-  "total_jobs": 115,
+  "total_jobs": 110,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1588,85 +1588,6 @@
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "ÖGRENCI ISLERI BÜROSU | MÜHENDİSLİK FAKÜLTESİ - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zSGIxVTZaSUxjRDh3NTdsQk5YaDZhSEw5RUd4czVvMHZEWWdxdHU5SlQ5YkZiRHRkZnd1ejh6eFJmWWZwUk16dFZkMGZuZVpFeGZVeVZ3dUYxSklqQVZzQk9sZUx0ODg?oc=5",
-      "date": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "summary": "ÖGRENCI ISLERI BÜROSU | MÜHENDİSLİK FAKÜLTESİ &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.796404+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "MEDEK (Süt ve Ürünleri) - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IM0NHRnFKRFFMcDZIYWlCQ2JPeEdkVTdfZDNSMm9FSzdYOTVMc1V5UjJqZ3RFNkZCZEhmS3hnb2djOUdWN3hjYmYtb1Jxa2lHRkdKc25DMFNaV1hlTWM3d21WU3VtTUJITFVDUWEzWjE?oc=5",
-      "date": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "summary": "MEDEK (Süt ve Ürünleri) &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.796558+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "33 ilde KPSS'siz personel alımı! Kahramanmaraş da listede - Kahramanmaraş Haber | Son Dakika Maraş Haberleri - Kahramanmaraş Bugün Gazetesi",
-      "source": "Kahramanmaraş Bugün Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkZwYU1rZGhlZlpvSk5OMDRUU1Q2clZXSEFueVY2MFUtTmlFWERxM2ltLVRuWUY3U0hjYjBJNFJQLUQ1NVJGa3JWdlRuVXNRamJBZG0wb1dFTmZqOTVUZGtIeUV6czVlWldnQVVIUl9mUUQ0UjRicldfZEUxWG5ib3B3QTF4S250X045MHl3QVFFQmtqQmFTaHZ3eUxzZzJiVmt3ZFlaUldyTy1u?oc=5",
-      "date": "Mon, 02 Nov 2026 07:07:00 GMT",
-      "search_query": "Bursa kamu işçi alımı İŞKUR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkZwYU1rZGhlZlpvSk5OMDRUU1Q2clZXSEFueVY2MFUtTmlFWERxM2ltLVRuWUY3U0hjYjBJNFJQLUQ1NVJGa3JWdlRuVXNRamJBZG0wb1dFTmZqOTVUZGtIeUV6czVlWldnQVVIUl9mUUQ0UjRicldfZEUxWG5ib3B3QTF4S250X045MHl3QVFFQmtqQmFTaHZ3eUxzZzJiVmt3ZFlaUldyTy1u?oc=5\" target=\"_blank\">33 ilde KPSS'siz personel alımı! Kahramanmaraş da listede - Kahramanmaraş Haber | Son Dakika Maraş Haberleri</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kahramanmaraş Bugün Gazetesi</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "2 yıllık üniversite mezunları hangi memurlukları tercih edebilir? KPSS ön lisans meslekleri | Özgün Haberleri - GZT",
-      "source": "GZT",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWl83R016aHBzNmJhSFF2cEJGRlFTRVAyTHF2clNXOGI5X3ZDWGdzZG1KR1VhSmcyenZUTEl2VWtaME8wR05KSjVDTGk5czJoTWpxVm1HWkxrdGMxcXUyRzlRWFBfWmhQa1ZkV090aUNhbjlRSnhrQkZNVlR0VGIwQm9SdTY3T2pvTG5qcVBuczNnRTFkNUo5cUg1eWhzYlA1NU5UQ0szN21hUXBXT21ubFU5QTh4dnJCdjFiRXJRb213ajQ?oc=5",
-      "date": "Mon, 02 Nov 2026 05:51:27 GMT",
-      "search_query": "Bursa ön lisans personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWl83R016aHBzNmJhSFF2cEJGRlFTRVAyTHF2clNXOGI5X3ZDWGdzZG1KR1VhSmcyenZUTEl2VWtaME8wR05KSjVDTGk5czJoTWpxVm1HWkxrdGMxcXUyRzlRWFBfWmhQa1ZkV090aUNhbjlRSnhrQkZNVlR0VGIwQm9SdTY3T2pvTG5qcVBuczNnRTFkNUo5cUg1eWhzYlA1NU5UQ0szN21hUXBXT21ubFU5QTh4dnJCdjFiRXJRb213ajQ?oc=5\" target=\"_blank\">2 yıllık üniversite mezunları hangi memurlukları tercih edebilir? KPSS ön lisans meslekleri | Özgün Haberleri</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GZT</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Kültür Bakanlığı 162 Personel Alımı Başladı! 67 İlde Başvuru - İşin Olsa",
-      "source": "İşin Olsa",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeVFaOGZ6WFV3S1hrTXB2V3B4S3ItdTZ1bXB2dlVyRUpBaHlNNHdBcFhCMVNrMzN5SXBDRDlxamlQTHhNalhZaUpfeVJ2ZVFIbmpFZEk5Z3hGZVRVV2U3ZFA2Y2FsMlZRY0lua2YtUE1zTEU1TnotR3RjWU14dmV5a3d6bGxtYmZISDJHZUhR?oc=5",
-      "date": "Mon, 02 Nov 2026 04:59:14 GMT",
-      "search_query": "Bursa KPSS 67 puan personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNeVFaOGZ6WFV3S1hrTXB2V3B4S3ItdTZ1bXB2dlVyRUpBaHlNNHdBcFhCMVNrMzN5SXBDRDlxamlQTHhNalhZaUpfeVJ2ZVFIbmpFZEk5Z3hGZVRVV2U3ZFA2Y2FsMlZRY0lua2YtUE1zTEU1TnotR3RjWU14dmV5a3d6bGxtYmZISDJHZUhR?oc=5\" target=\"_blank\">Kültür Bakanlığı 162 Personel Alımı Başladı! 67 İlde Başvuru</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">İşin Olsa</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "67 puan şartı/alt sınırı kontrol edilmeli",
         "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     },
