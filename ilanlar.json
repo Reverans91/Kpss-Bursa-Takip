@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T13:51:11.020840+00:00",
+  "updated_at": "2026-12-02T19:45:49.704861+00:00",
   "source": "Google News RSS",
-  "total_jobs": 102,
+  "total_jobs": 100,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1418,48 +1418,6 @@
       "summary": "ISO/IEC 27001:2022 Bilgi Güvenliği Yönetim Sistemi Denetim ve Belgelendirme Hizmeti Alımı İlanı &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
       "search_query": "site:uludag.edu.tr personel alımı",
       "first_seen": "2026-11-07T16:15:22.795262+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Bursa'ya MEB'den yeni laboratuvar - Olay Gazetesi Bursa - Olay Gazetesi Bursa",
-      "source": "Olay Gazetesi Bursa",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00MHBicUhFMWxRc0ZPN2htYWJhWTQxMk5TdnBKbG14VVpBVWowOEttR0dGd0Nac05XTFEyT2RUeFFiTURBNFRCNEh2Z3dObENZMUVPM0hKeHNaODdFaUJyOFhQcW56dEVWY1pqaXFubkTSAXhBVV95cUxQZVczQzVHRXhIN3Ytc2E4ZVdSUWtXVDV2WHVYV3A3Nllfa25JVFZpVENZcW9JVFVuSk4tOURJcDdGcXppeno0TVYxSmVSVVV1Q2E1UkRtajJ2VklRcmYzRUpvZGkxTEdpdTc1dHlVRzVld3dHS2M1WW8?oc=5",
-      "date": "Mon, 02 Nov 2026 18:19:14 GMT",
-      "summary": "Bursa'ya MEB'den yeni laboratuvar - Olay Gazetesi Bursa &nbsp;&nbsp; Olay Gazetesi Bursa",
-      "search_query": "Bursa Canva personel alımı",
-      "first_seen": "2026-11-07T16:15:20.236058+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "MimED2026 Mimarlık Öğrencileri Proje Ödülleri - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnFxb1JNQ2lLLVNJODlpTTg1SUhXZnYzUnB5ajdldndaMkJ2YXhqQVRhaEdmaExSUkVmMXgzWFlqeXdOeHo4dHdzNDJ5MDVwSFhWaWw2aVJFc3UwMVVxWWw4NVRzX3FLeVN3S2wtNHQyRko3LUNudFBycHVnSWxSUU5XV1VMc3FIM3k5eGtHWWg?oc=5",
-      "date": "Mon, 02 Nov 2026 14:29:59 GMT",
-      "summary": "MimED2026 Mimarlık Öğrencileri Proje Ödülleri &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.795756+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
