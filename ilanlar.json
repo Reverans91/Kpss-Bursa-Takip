@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T19:45:49.704861+00:00",
+  "updated_at": "2026-12-03T01:57:32.501548+00:00",
   "source": "Google News RSS",
-  "total_jobs": 100,
+  "total_jobs": 99,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -1397,27 +1397,6 @@
       "summary": "Ehliyet almak isteyenlere kötü haber! Artık daha da zorlaşacak! &nbsp;&nbsp; Bursada Bugün",
       "search_query": "Bursa kamu şoför alımı B ehliyet",
       "first_seen": "2026-11-07T16:15:19.854956+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "ISO/IEC 27001:2022 Bilgi Güvenliği Yönetim Sistemi Denetim ve Belgelendirme Hizmeti Alımı İlanı - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTlRrZ1p0TWhyZUNFWnhrelNCbmJSNjltZDlaN1NlOS1jZVZMWHNFLTlpXzFTbGpPajAwS3JhOTdzdW9aQm5mU2RvSTRJVmp4Zjlaci03Q1J3Z0M5anByTmIxT2FXOTJ6dlBQbWltLXBGTDQyNFJFWE1QU1E2NGZVU3ZheGR1MEFjbXU0LVJWcWRsQS1VWWI5V09ZeXI2MHJQUEk2X0FFWmhTMklqSFRGTUczM3FRWEZNendyR1hHY3A3c0VqNVNPdnpaVC1idGQxeHFV?oc=5",
-      "date": "Mon, 02 Nov 2026 19:50:16 GMT",
-      "summary": "ISO/IEC 27001:2022 Bilgi Güvenliği Yönetim Sistemi Denetim ve Belgelendirme Hizmeti Alımı İlanı &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.795262+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
