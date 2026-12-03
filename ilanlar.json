@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T13:53:43.998101+00:00",
+  "updated_at": "2026-12-03T19:41:25.706406+00:00",
   "source": "Google News RSS",
-  "total_jobs": 86,
+  "total_jobs": 85,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -389,19 +389,6 @@
       ],
       "match_reasons": [
         "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alacak - Kamudanhaber",
-      "source": "Kamudanhaber",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEZ6T0xFc3J0SGp4MGhrVVBRME80YTNqTjZkejBKX1ZRLWkzdlRZWC1pYmFIdXRNbjdaQWtlSFRFUmJzc2Z6MFFHQjV1a2ZGZUhKaURwWVpXbEdRbmNVdTllWU9wbUJDYjdsQWdPdm5tU2YyNnNsWEhrMG9oajg5c1E2OXdobTVSem4xTQ?oc=5",
-      "date": "Tue, 03 Nov 2026 17:30:00 GMT",
-      "search_query": "Bursa sözleşmeli personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEZ6T0xFc3J0SGp4MGhrVVBRME80YTNqTjZkejBKX1ZRLWkzdlRZWC1pYmFIdXRNbjdaQWtlSFRFUmJzc2Z6MFFHQjV1a2ZGZUhKaURwWVpXbEdRbmNVdTllWU9wbUJDYjdsQWdPdm5tU2YyNnNsWEhrMG9oajg5c1E2OXdobTVSem4xTQ?oc=5\" target=\"_blank\">Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alacak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kamudanhaber</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     },
     {
