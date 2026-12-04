@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T13:06:04.512881+00:00",
+  "updated_at": "2026-12-04T18:54:39.194461+00:00",
   "source": "Google News RSS",
-  "total_jobs": 72,
+  "total_jobs": 68,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -78,72 +78,6 @@
       "summary": "Matlı Holding’den Dış Ticaret Programı Öğrencilerine CV Hazırlama ve Mülakat Teknikleri Semineri &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
       "search_query": "site:uludag.edu.tr personel alımı",
       "first_seen": "2026-11-07T16:15:22.795621+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "BELEDİYELERDE KPSS ŞARTSIZ İŞÇİ ALIMI 2026: Hangi mesleklerde personel alımı olacak? Başvurular ne zaman? İşte kadrolar ve başvuru şartları - Yeni Şafak",
-      "source": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNURvc3ZQWGZnLTA4aHlQLWQ4RllQUFk5LXdqdFFHM21PZFVJVExlSDBPOFZ2THVuMzZ1NnR0VFMwLWVaVDlfSHpLcFBvYm44eU9DcUxGc1FoNDFxdDJHUTBIYUwxMXRXSnFkTDByUnR2MWo1dldDcUxMZ0JHRFdzajYtYVAxMTVReFVVcWk3N2FHTnNKVmNDR2xYQWFSQjdOQklpandzdmdfRlFxcEFHUXJhUlFSalN1R3ZOTWs1ZVMzc0tuWHU3YWhHeXV2Ym1pNXdNV2hkV2R1Ry10WDhILUxJOExhQ0NTQml4dlA1QVBWUlVqWGhXNi1KcUg5eFJEUk5sRGM1YVFNQm1SWHhUMw?oc=5",
-      "date": "Wed, 04 Nov 2026 17:34:00 GMT",
-      "search_query": "Bursa memur alımı KPSS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxNNURvc3ZQWGZnLTA4aHlQLWQ4RllQUFk5LXdqdFFHM21PZFVJVExlSDBPOFZ2THVuMzZ1NnR0VFMwLWVaVDlfSHpLcFBvYm44eU9DcUxGc1FoNDFxdDJHUTBIYUwxMXRXSnFkTDByUnR2MWo1dldDcUxMZ0JHRFdzajYtYVAxMTVReFVVcWk3N2FHTnNKVmNDR2xYQWFSQjdOQklpandzdmdfRlFxcEFHUXJhUlFSalN1R3ZOTWs1ZVMzc0tuWHU3YWhHeXV2Ym1pNXdNV2hkV2R1Ry10WDhILUxJOExhQ0NTQml4dlA1QVBWUlVqWGhXNi1KcUg5eFJEUk5sRGM1YVFNQm1SWHhUMw?oc=5\" target=\"_blank\">BELEDİYELERDE KPSS ŞARTSIZ İŞÇİ ALIMI 2026: Hangi mesleklerde personel alımı olacak? Başvurular ne zaman? İşte kadrolar ve başvuru şartları</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "CTE İNFAZ KORUMA MEMUR KPSS TABAN PUANI 2026: Gardiyanlık için kaç puan gerekiyor? 70 puan yeterli mi? KPSSP3, KPSSP93 ve KPSSP94 puan şartları - Yeni Şafak",
-      "source": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQUGJITzBzVEozYUNuRUFMbVJ3anZSWVIwMzNwNTZleDlKdDlwNXJBNFVCeTlURlRIcTByeTNkNzJjNmRxUFRrUXA2YnQtZTZ6X3BJTEZTa25MQ0ZTYzlLXzB2Uy1YWjBEaEQ0OGVqUm05NG56MlZ0RXF5VnJGY3B1X3Fob05UVUlCNWVxNnczSHFsbmdhRmRKZ1ROejMtc3JrWWVSeFdFeHViVXZxd0Zvbkg2WUtldWV4SmhCWnQxM2NKbUkzc2k5NElCVk8tUEl6bFZVck9PSUFyOHlXNWZkY25qVVg5dG1NWjBxNks5amJBOG1Ec0VZZktEWEY3UWctaEQ5RGxRNGNRZGdOT0VBUldBOTQ?oc=5",
-      "date": "Wed, 04 Nov 2026 15:16:44 GMT",
-      "search_query": "Bursa KPSS P93 alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxQUGJITzBzVEozYUNuRUFMbVJ3anZSWVIwMzNwNTZleDlKdDlwNXJBNFVCeTlURlRIcTByeTNkNzJjNmRxUFRrUXA2YnQtZTZ6X3BJTEZTa25MQ0ZTYzlLXzB2Uy1YWjBEaEQ0OGVqUm05NG56MlZ0RXF5VnJGY3B1X3Fob05UVUlCNWVxNnczSHFsbmdhRmRKZ1ROejMtc3JrWWVSeFdFeHViVXZxd0Zvbkg2WUtldWV4SmhCWnQxM2NKbUkzc2k5NElCVk8tUEl6bFZVck9PSUFyOHlXNWZkY25qVVg5dG1NWjBxNks5amJBOG1Ec0VZZktEWEY3UWctaEQ5RGxRNGNRZGdOT0VBUldBOTQ?oc=5\" target=\"_blank\">CTE İNFAZ KORUMA MEMUR KPSS TABAN PUANI 2026: Gardiyanlık için kaç puan gerekiyor? 70 puan yeterli mi? KPSSP3, KPSSP93 ve KPSSP94 puan şartları</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS, yaş, mezuniyet veya sertifika şartı kontrol edilmeli"
-      ]
-    },
-    {
-      "title": "İŞKUR GENÇLİK PROGRAMI KAPSAMINDA HAK KAZANAN ADAYLARDAN İSTENEN BELGELER - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0VpTGpjLTV2ZGVuWlByNVZSQmtydVRJaVhfYnFsUlU1TjFkaDBpdE5ZZTdLUkg0NUJfTlJqOUZlcEN0LWRVaGdjYWY2LThSd3MzV2xsRXk2dXJ3MlU0cE04YlFsWGJwazIzQnBFT3dyRkV3VDBBNmZLaUFTUzVPT1B1Wjg1V0EwWVBOYzlLZkdzdnVvblN6ZFdhYURyb1VhZEhSTHEyMmZ6aFBBQWxsUXQ1bWhBcnRPVG1iTQ?oc=5",
-      "date": "Wed, 04 Nov 2026 15:06:13 GMT",
-      "summary": "İŞKUR GENÇLİK PROGRAMI KAPSAMINDA HAK KAZANAN ADAYLARDAN İSTENEN BELGELER &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.795884+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "2027 Ehliyet ve Pasaport Ücretleri Ne Kadar Olacak? - Bursada Bugün",
-      "source": "Bursada Bugün",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFl6cUFObFJKU2NxX2t4X24wTHQ1aW9LY2lDRGRzY1ctZGd0TU5OallfbHdCSXowdnVfa3MwRXU5QnUxSzBpNVR5dFdnYUlhZXc1QTJBTll3SHVQLV9wakNMS3JmcTRwZ3JDejhzUFI3V2xfa3JHSGVtLVZCMXRZdWw5SUVsWXFhOEE5SDM3NmVudUZlajM1dE5YXzhDOWvSAaIBQVVfeXFMTmlLcDFRTFNrUEZ3Um94T3lEdjhmRkVJeGIxMDFCNWlOQWxKS2NicVdvaUxXMHBzRm5JcFc3WTVRTEpFNEQ5U2JPak1fTFU1TGNiYVgxNWxneDBfdFBSYk1kaTJNZzJuUWlheXZoMXRxdXZkY2JIQlkzcktEZzZsYlU0MGw4ZlpDaFNNczEyamRGMjZVYV85S2V3Qzh0S1lzVXhR?oc=5",
-      "date": "Wed, 04 Nov 2026 14:02:00 GMT",
-      "summary": "2027 Ehliyet ve Pasaport Ücretleri Ne Kadar Olacak? &nbsp;&nbsp; Bursada Bugün",
-      "search_query": "Bursa kamu şoför alımı B ehliyet",
-      "first_seen": "2026-11-07T16:15:19.855168+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
