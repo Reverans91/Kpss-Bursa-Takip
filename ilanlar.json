@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T01:58:16.927791+00:00",
+  "updated_at": "2026-12-04T07:00:10.474707+00:00",
   "source": "Google News RSS",
-  "total_jobs": 83,
+  "total_jobs": 82,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -315,27 +315,6 @@
       "summary": "MESLEK YÜKSEKOKULLARI KOORDINATÖRLÜĞÜ &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
       "search_query": "site:uludag.edu.tr personel alımı",
       "first_seen": "2026-11-07T16:15:22.796784+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Öğretim Elemanımızın Projesi COP31’de Yer Alacak - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW5KREE5SDlad2hldTc3RG90OXVCV3ZyN0stOWVsb0x6WVplbFpyTllHQkxrRTZoLVFyaVFrNVZBcWZZSXNkOTg5czYyeDlnNzR3RUZ1ZnVscGZSSm5WYjNTZ0F3Nmcza2VwQWx0VEJqeElQVGR3SFhqODVKY0xnemlQQVZJYWp5c1JOV3lUbVROVmNZNGc?oc=5",
-      "date": "Wed, 04 Nov 2026 03:57:58 GMT",
-      "summary": "Öğretim Elemanımızın Projesi COP31’de Yer Alacak &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.795511+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
