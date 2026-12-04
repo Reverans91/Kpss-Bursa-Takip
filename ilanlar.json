@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T19:41:25.706406+00:00",
+  "updated_at": "2026-12-04T01:58:16.927791+00:00",
   "source": "Google News RSS",
-  "total_jobs": 85,
+  "total_jobs": 83,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -336,48 +336,6 @@
       "summary": "Öğretim Elemanımızın Projesi COP31’de Yer Alacak &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
       "search_query": "site:uludag.edu.tr personel alımı",
       "first_seen": "2026-11-07T16:15:22.795511+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "- Bursa Teknik Üniversitesi",
-      "source": "Bursa Teknik Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeTdsNjQzdWg0eHlnVUx3cTMtdWlxQzJFWXhVQTFXcy1aVTVUNVVWVGhUT2I0eV9mODEyaFB3TlVtNlZMdFdaaXMwdF8yTnhaYUdVZ1JmcXpLZFhwbDZtMFBnWUhaTkdiRzcwamZIVHhxNnl2WHBBSnJkakh6UkdiVm90Q3hRdU9tX203ODV3T1hBWnZ0S25qa2hVVEg3aDN0QlFYVDltUnZsSHNKZHFJSjZlY01PREdqc0ZGT0J4dUFhYXBJRmVfQ3FlWDJYYno5U3pyOFlBX0dJRHhGTHFHQzFFampRb1E1RWd1VE9DOHFJanBvSVE?oc=5",
-      "date": "Tue, 03 Nov 2026 21:11:33 GMT",
-      "summary": "&nbsp;&nbsp; Bursa Teknik Üniversitesi",
-      "search_query": "site:btu.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:23.165743+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Pasaport almak ve telefon getirmek daha pahalı olacak! İşte 2027'nin yeni ücretleri - Bursavar",
-      "source": "Bursavar",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXpqUW04dWZZZkoyai1DU29fc1dHVTVnMlJSdHR3ZUZCc0dUWVhNdzhYUkxta0dJdXVPMnVlV0VPblZwd0pNSnRLZUJhU3RpSzlfUzU1MFFTa0VMVm9FcEk0X1VCRXhRaExIeVVxeUpMNDZyMWNpMTNsdldlazhobTkzSExxVXJ5QW9PMlhJQmRhS2NQQkNuVG5BZGV3MUN4elBPX1UySnFBQ3VXUGw3TF9zQ3ZXWWtKMU81bXVR0gHDAUFVX3lxTFByb0NLT1VOZ1Fva3pteTAzRjhTSUphcVlTdTItMi16eml3Nms1TUhZME5ISjNSTEpRQ3hESkVobGJnclZ5djhiRGo3TzZabTNid3dOVW1ZcDBCX0xSeXVjazFSSWpIeXlqVGlSWXdTczlUOUh4SURiV1QwVExONVdxNzNleExfM2FwNGJBNHVQM1R5MWxwTmZXaEdJTHJXTmZ0UzJNLUVBUzhQdm1oMkgyaGRlaUFQNnVWNUJzajREX1FSYw?oc=5",
-      "date": "Tue, 03 Nov 2026 20:30:00 GMT",
-      "summary": "Pasaport almak ve telefon getirmek daha pahalı olacak! İşte 2027'nin yeni ücretleri &nbsp;&nbsp; Bursavar",
-      "search_query": "Bursa kamu şoför alımı B ehliyet",
-      "first_seen": "2026-11-07T16:15:19.855351+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
