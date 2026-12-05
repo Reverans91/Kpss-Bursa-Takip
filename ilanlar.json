@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T00:59:37.026818+00:00",
+  "updated_at": "2026-12-05T06:56:40.252734+00:00",
   "source": "Google News RSS",
-  "total_jobs": 67,
+  "total_jobs": 64,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -571,44 +571,6 @@
       ],
       "match_reasons": [
         "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Adalet Bakanlığı 15 bin personel alımı sonuçları ne zaman açıklanacak? Adalet Bakanlığı personel alım sonuçları nereden sorgulanır? - Haber Sunum",
-      "source": "Haber Sunum",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT2IwWHlKQzlCRWFybEVUdU5XUlpIVGh1UnNWZUp5RlpWcU0zNndRTkdLZDBoUlVJMnhYcXVpYUZNSTBxYlZKYXl5ZnpBMG9fMW13c1FuN3hyTXlDT2pnS005WWZRbUJMekpCR2oycndjRlNGRms1dGRpTktteXlGTGJzUXNmQURoQVVUTWpCSmZnV2d4dlJuQjloNjRKTDF1SExLRjkwUktQdERteFBuczlGOVBaamRNTzc1cnhXelNxQnhVTFdsZVR6U1pBQ3plZTdDdW1PeFZyQ09keGhXdUFxb2VzOHRNQ1IxNGVfVThDcC0yOGc?oc=5",
-      "date": "Thu, 05 Nov 2026 06:40:10 GMT",
-      "search_query": "Bursa sözleşmeli personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT2IwWHlKQzlCRWFybEVUdU5XUlpIVGh1UnNWZUp5RlpWcU0zNndRTkdLZDBoUlVJMnhYcXVpYUZNSTBxYlZKYXl5ZnpBMG9fMW13c1FuN3hyTXlDT2pnS005WWZRbUJMekpCR2oycndjRlNGRms1dGRpTktteXlGTGJzUXNmQURoQVVUTWpCSmZnV2d4dlJuQjloNjRKTDF1SExLRjkwUktQdERteFBuczlGOVBaamRNTzc1cnhXelNxQnhVTFdsZVR6U1pBQ3plZTdDdW1PeFZyQ09keGhXdUFxb2VzOHRNQ1IxNGVfVThDcC0yOGc?oc=5\" target=\"_blank\">Adalet Bakanlığı 15 bin personel alımı sonuçları ne zaman açıklanacak? Adalet Bakanlığı personel alım sonuçları nereden sorgulanır?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Haber Sunum</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Aile Bakanlığı Yeni Personel Alımları Başlattı: Güncel İlanlar - kamupersonelialimi.com",
-      "source": "kamupersonelialimi.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakhjT3pRS1JBdktrbWppV0s2bzNHaTdOLWhRSUc4cHhtNTZCcmtLVWdOZmFlMGVFU3IzQ0pVMmJTejU1aGhycEFmeHJXUC0yd1k0TTlxUnl4U1ZiRlhqVHd6dXFJYTd5aUlpS2ZOX052d1dhYjFkbmtiOEN6QnJCQTlHdng4eVlOblh2cnlDYmN0R1FHaHFlcFo3U2hPR2paa0s4RXBreG9Pb1dyU1ZrMGJObw?oc=5",
-      "date": "Thu, 05 Nov 2026 05:45:42 GMT",
-      "search_query": "Bursa kamu personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPakhjT3pRS1JBdktrbWppV0s2bzNHaTdOLWhRSUc4cHhtNTZCcmtLVWdOZmFlMGVFU3IzQ0pVMmJTejU1aGhycEFmeHJXUC0yd1k0TTlxUnl4U1ZiRlhqVHd6dXFJYTd5aUlpS2ZOX052d1dhYjFkbmtiOEN6QnJCQTlHdng4eVlOblh2cnlDYmN0R1FHaHFlcFo3U2hPR2paa0s4RXBreG9Pb1dyU1ZrMGJObw?oc=5\" target=\"_blank\">Aile Bakanlığı Yeni Personel Alımları Başlattı: Güncel İlanlar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kamupersonelialimi.com</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "TÜRKŞEKER 42 Sözleşmeli Personel Alacak: Başvurular 9 Kasım’da Başlıyor - Habere Güven",
-      "source": "Habere Güven",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSVFNQkZTZVJJZVkyY1JnejRNS2pVYUxNU01ocjJRSGhKcTJYS3VndkpFM3hpTlhLdWlUZy0tYlVlSWhuNWIzckxKVl9pUUN4NnZPZzhaMnVoQk1PWWwzT3FJczViMTZwb2tIWWhVbmdITlZOTmlISkxOcnlweENTcU9zcXRlNDE1dGJ0SE85OUhpNzlQWnRuS1QweXhvQQ?oc=5",
-      "date": "Thu, 05 Nov 2026 05:36:00 GMT",
-      "search_query": "Bursa sözleşmeli personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSVFNQkZTZVJJZVkyY1JnejRNS2pVYUxNU01ocjJRSGhKcTJYS3VndkpFM3hpTlhLdWlUZy0tYlVlSWhuNWIzckxKVl9pUUN4NnZPZzhaMnVoQk1PWWwzT3FJczViMTZwb2tIWWhVbmdITlZOTmlISkxOcnlweENTcU9zcXRlNDE1dGJ0SE85OUhpNzlQWnRuS1QweXhvQQ?oc=5\" target=\"_blank\">TÜRKŞEKER 42 Sözleşmeli Personel Alacak: Başvurular 9 Kasım’da Başlıyor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Habere Güven</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     },
     {
