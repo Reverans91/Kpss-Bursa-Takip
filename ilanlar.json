@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T18:54:39.194461+00:00",
+  "updated_at": "2026-12-05T00:59:37.026818+00:00",
   "source": "Google News RSS",
-  "total_jobs": 68,
+  "total_jobs": 67,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -70,27 +70,6 @@
     ]
   },
   "jobs": [
-    {
-      "title": "Matlı Holding’den Dış Ticaret Programı Öğrencilerine CV Hazırlama ve Mülakat Teknikleri Semineri - Bursa Uludağ Üniversitesi",
-      "source": "Bursa Uludağ Üniversitesi",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHA4d1NfcDQ5NFY0SWswajBBVTFkQi10alFneEVMVXJUbVRGdTRtX3NOVFVjMll0dEZYVFdJTWtQNXczWlc4VkVkSFlFME0xbWNKVFhqQVZDQ2dCeGVrX2xKYWlKX1BrUlhvZFhEZmNKSEswQm5SQjlSRFJTV3JiQzlndWducklBQjFTSW81LWNBYU9oTE84cWF5cFdETUJJdHp0M1p1MVZ6eGpJMkRXWFFId2pKWUpYMkltRzZoZ1FCVEVwNGRXZkVLTi1uazRT?oc=5",
-      "date": "Wed, 04 Nov 2026 23:17:19 GMT",
-      "summary": "Matlı Holding’den Dış Ticaret Programı Öğrencilerine CV Hazırlama ve Mülakat Teknikleri Semineri &nbsp;&nbsp; Bursa Uludağ Üniversitesi",
-      "search_query": "site:uludag.edu.tr personel alımı",
-      "first_seen": "2026-11-07T16:15:22.795621+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
     {
       "title": "Bursa'da Proje Okulu Öğretmenine Emsal Karar: Mahkeme Yürütmeyi Durdurdu - Ajans04",
       "source": "Ajans04",
