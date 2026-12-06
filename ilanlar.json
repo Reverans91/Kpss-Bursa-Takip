@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T00:47:54.143829+00:00",
+  "updated_at": "2026-12-06T06:55:46.039750+00:00",
   "source": "Google News RSS",
-  "total_jobs": 38,
+  "total_jobs": 34,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -714,75 +714,6 @@
       ],
       "match_reasons": [
         "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Bursa'da dolgun maaşlı iş fırsatı! Almanca bilenler aranıyor, başvurular başladı - Bursada Bugün",
-      "source": "Bursada Bugün",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOczFzWklVd1JGanktTHFxTzhhUEVNYkFpNmd6RllOU1pWbmN0bWdOeTZmb1N6RGVYQzdkeDFkcHVFVG9CZ1VEUHFoVzlDTnZ3RGNidWRGeEk4ZnlVb1JtN1ZoYTlER2YtanBMRVVVZHBaMTZQdzZwdUkxTXFJR2MzdjVsa1NTYXl6ZU5WWTNTejRGZjV0SHJwdjljT2F2Sl8zTXZ4dllXb0RNX0dFRk9FS2dSNVhFOUhpem5qWnRGWjY1R21P0gHHAUFVX3lxTE9aZUR1ZkF3MjBvRXc0empfalZGQUhtbVM1RGR5MVROVnJOVHZTay1ySllJTGRPQkt0Y1ptRVlqYUVfMGNYWHJyMUhEYWtWaGl4Umlndm4xMG5ObVZDRG1qWTJnTEc2SEgyT0NRYmtBaW55c2VwWmxraFRNMHJUb3k1azlmUGlVXzkwS1V0cVJXYWdBWHhyckxvd3RWbjhyYXctczRkYU9LaTctV2VrUlpjczNsNkZueXZjbEVIaEhpU2UxZF8zbXc?oc=5",
-      "date": "Fri, 06 Nov 2026 06:45:00 GMT",
-      "summary": "Bursa'da dolgun maaşlı iş fırsatı! Almanca bilenler aranıyor, başvurular başladı &nbsp;&nbsp; Bursada Bugün",
-      "search_query": "Bursa büro personeli alımı",
-      "first_seen": "2026-11-07T16:15:16.585442+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "SGK’da memur olma fırsatı! Başvurular için tarih verildi - bursa tv",
-      "source": "bursa tv",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2pqczE4S0liZ044UGVQLU5OVnRncUhxQkw5YUE1Rm4yNkQwN1NuaHppN0NhSFZQbHZCS09SOERfcUkxUV91TmFFQW04U1l4R2o0NDdXY0RkWi1wd2pXSnd6UEFpd3V1Z01mMHhNOHdoWlN5NG0wdjM3Rk9NTHB3UHptZDNnT3No?oc=5",
-      "date": "Fri, 06 Nov 2026 06:25:00 GMT",
-      "summary": "SGK’da memur olma fırsatı! Başvurular için tarih verildi &nbsp;&nbsp; bursa tv",
-      "search_query": "Bursa memur alımı KPSS",
-      "first_seen": "2026-11-07T16:15:16.246495+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Marmara Üniversitesi 10 Sözleşmeli Personel Alacak: Başvurular 20 Kasım'da Sona Erecek - Habere Güven",
-      "source": "Habere Güven",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdnFnZVg1V0JrY3VacUZOOUhVLUF0VjVWRHRWQ1N1LWlYWDZWQlRoSGQ5UE5sMXlzU0FhcExPNUZsVi1vYkNUaXI5X0doczN3bVlyZGhoNkhaRlE1Z0hScVl1NjlrZENTMFpaY1ZTLWtaX090enZrc0p2NzV0TFpTOUh5eDI2eDYwa0hvNVRIcUExaGZNWUFKZXVEYUIyX3NOWDJKZHBnaUZvWmRZODdJQ0ln?oc=5",
-      "date": "Fri, 06 Nov 2026 06:14:00 GMT",
-      "search_query": "Bursa sözleşmeli personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdnFnZVg1V0JrY3VacUZOOUhVLUF0VjVWRHRWQ1N1LWlYWDZWQlRoSGQ5UE5sMXlzU0FhcExPNUZsVi1vYkNUaXI5X0doczN3bVlyZGhoNkhaRlE1Z0hScVl1NjlrZENTMFpaY1ZTLWtaX090enZrc0p2NzV0TFpTOUh5eDI2eDYwa0hvNVRIcUExaGZNWUFKZXVEYUIyX3NOWDJKZHBnaUZvWmRZODdJQ0ln?oc=5\" target=\"_blank\">Marmara Üniversitesi 10 Sözleşmeli Personel Alacak: Başvurular 20 Kasım'da Sona Erecek</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Habere Güven</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Kültür ve Turizm Bakanlığı 162 Kütüphaneci Alıyor: 67 İlin Kontenjanları, KPSS ve Başvuru Şartları - Doğayı Dinle",
-      "source": "Doğayı Dinle",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY180T2VRblY3VERHS1NuU1p5ZGdGSVhzWXNZOF91UWlEd1JzQ1RDb1FIamdXRlNTZC1hUEFkVEF2OEJNa2VDVG13OElDdGtxU3lpOFpOcjlibDdkaGhXU0F5dmFaejBHS1BVTENEc0pxQzJNb05yNGJoOUVQVlBxWm9Lc2s3b3J6VHFTVTBxVXQ0dnZNR1I3bzd5NDBQbVRnYzNhQldSVHdwLVlpNTYyMVlBdGtKYThoM1hiTEh3UFhGcXV6ZkthVURrT0ZNVjRSWXhIbkt6NUF6Zk9IYzJR?oc=5",
-      "date": "Fri, 06 Nov 2026 06:07:24 GMT",
-      "search_query": "Bursa KPSS 67 puan personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY180T2VRblY3VERHS1NuU1p5ZGdGSVhzWXNZOF91UWlEd1JzQ1RDb1FIamdXRlNTZC1hUEFkVEF2OEJNa2VDVG13OElDdGtxU3lpOFpOcjlibDdkaGhXU0F5dmFaejBHS1BVTENEc0pxQzJNb05yNGJoOUVQVlBxWm9Lc2s3b3J6VHFTVTBxVXQ0dnZNR1I3bzd5NDBQbVRnYzNhQldSVHdwLVlpNTYyMVlBdGtKYThoM1hiTEh3UFhGcXV6ZkthVURrT0ZNVjRSWXhIbkt6NUF6Zk9IYzJR?oc=5\" target=\"_blank\">Kültür ve Turizm Bakanlığı 162 Kütüphaneci Alıyor: 67 İlin Kontenjanları, KPSS ve Başvuru Şartları</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Doğayı Dinle</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "67 puan şartı/alt sınırı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
       ]
     }
   ]
