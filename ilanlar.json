@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T00:47:38.331870+00:00",
+  "updated_at": "2026-12-07T07:17:57.222588+00:00",
   "source": "Google News RSS",
-  "total_jobs": 14,
+  "total_jobs": 11,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -237,53 +237,6 @@
       "summary": "Nilüfer Bursa'da Gerçekleşen İş Buluşmasında 208 Başvuru Yapıldı &nbsp;&nbsp; Mersin Haber",
       "search_query": "Bursa büro personeli alımı",
       "first_seen": "2026-11-07T16:15:16.585709+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Ehliyet Fiyatlarına Büyük Zam Yolda! İşte Beklenen Rakam - İnegöl Online",
-      "source": "İnegöl Online",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQW04ald3ZWg5Wk5KOWJ6NFVQbjJkR0VNZ0hyT0ZlZkhFMkk0UzVzVDNEQ1lNOWptOUlJa2xYN2ZtNGhWZ1loLU1scHpBam9XbjZjaDRDX0x3MGFMejFEbUlwQXpVa3lsa0xXeDU1YlMtWlFMUlRNc1VXRnZLcHZtalRweVhQLUwtZG42SzFudDNYMnBaT1BmYnBsQktWZw?oc=5",
-      "date": "Sat, 07 Nov 2026 06:50:00 GMT",
-      "search_query": "Bursa kamu şoför alımı B ehliyet",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPQW04ald3ZWg5Wk5KOWJ6NFVQbjJkR0VNZ0hyT0ZlZkhFMkk0UzVzVDNEQ1lNOWptOUlJa2xYN2ZtNGhWZ1loLU1scHpBam9XbjZjaDRDX0x3MGFMejFEbUlwQXpVa3lsa0xXeDU1YlMtWlFMUlRNc1VXRnZLcHZtalRweVhQLUwtZG42SzFudDNYMnBaT1BmYnBsQktWZw?oc=5\" target=\"_blank\">Ehliyet Fiyatlarına Büyük Zam Yolda! İşte Beklenen Rakam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">İnegöl Online</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Bakan Çiftçi duyurdu: 10 bin polis alımı yapılacak - Haber Sunum",
-      "source": "Haber Sunum",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVdqTjl5clo4dUJrZ1ZtZDZyWnNWV29taFpYMHFwcnk2WS1reW5fbG0yWkdwTVFXOTR1T3VKLXZLblNJMHVCZzRteUVwRVkwTHNVWlJFWWxZMnpaTzBsT0dzbi01OHpUdzRvYmFKdWlEbjN1bm5HOWtBMHg3dzlKZVB4VzFmYUdmNndB?oc=5",
-      "date": "Sat, 07 Nov 2026 06:40:05 GMT",
-      "search_query": "Bursa ön lisans personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVdqTjl5clo4dUJrZ1ZtZDZyWnNWV29taFpYMHFwcnk2WS1reW5fbG0yWkdwTVFXOTR1T3VKLXZLblNJMHVCZzRteUVwRVkwTHNVWlJFWWxZMnpaTzBsT0dzbi01OHpUdzRvYmFKdWlEbjN1bm5HOWtBMHg3dzlKZVB4VzFmYUdmNndB?oc=5\" target=\"_blank\">Bakan Çiftçi duyurdu: 10 bin polis alımı yapılacak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Haber Sunum</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans şartı kontrol edilmeli",
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    },
-    {
-      "title": "Ehliyet almak isteyenlere kötü haber! Artık daha da zorlaşacak! - Bursada Bugün",
-      "source": "Bursada Bugün",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekpPaHdLc1ZBUGZMS24zdklkNHc2dUEtOTh5MnNEcWUwVE1hMlc0a1I2cG5ld2liSktyam5wOWFUNWFsamY0ejhRTUJPS3dNMGxQRDM0LVVoSjdrdUx1UDM1Uk91WDhjUmhjZWRwYUV1dnNwX3NFbmJDVmFzdDBaTUJDelZ0NGJTQXh0ZDVpN1BkSWZmYlVjVzFJSjRKRnhIQnhOVkN6YVR6cjZwcXfSAbABQVVfeXFMTjhyajZXeU15Q1ZnZkE4UkV5LUY0M296djQyTjE3SC1zLUZvWS02ckNxUHFUNVlwdU40NlRpbEtFbUpZemtFNllRM09ST3Z3alhHV0o1OXRFNzE5X0s2dkpjcktDMDRfckJweG9aQU5KZHotVC1LYXFSaGdmZ3VJZzNfRWpkX2ltRFVIQk1OaXRpejJTZy01UGdYOEFvZEYzaFZ0NE1Ya2VzSVJTdy1PeTk?oc=5",
-      "date": "Sat, 07 Nov 2026 05:49:08 GMT",
-      "summary": "Ehliyet almak isteyenlere kötü haber! Artık daha da zorlaşacak! &nbsp;&nbsp; Bursada Bugün",
-      "search_query": "Bursa kamu şoför alımı B ehliyet",
-      "first_seen": "2026-11-07T16:15:19.854956+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
