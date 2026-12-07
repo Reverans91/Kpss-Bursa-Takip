@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T18:38:23.398133+00:00",
+  "updated_at": "2026-12-07T00:47:38.331870+00:00",
   "source": "Google News RSS",
-  "total_jobs": 16,
+  "total_jobs": 14,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -284,48 +284,6 @@
       "summary": "Ehliyet almak isteyenlere kötü haber! Artık daha da zorlaşacak! &nbsp;&nbsp; Bursada Bugün",
       "search_query": "Bursa kamu şoför alımı B ehliyet",
       "first_seen": "2026-11-07T16:15:19.854956+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "2027'de ehliyet almak cep yakacak! Maliyet 50 bin liraya yaklaşıyor - Bursa Hayat Gazetesi",
-      "source": "Bursa Hayat Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNG5lVHFSbG10SU9oOUFndkQ0YTVUVEJUb243a0M3dTFlaUJSMFktTWtPcElUQnFVRXlzNUZhbmZwQV94WG9rRmlyaWN1YUFXcmQ3RXVQSndjMzJKNFFxMDBhWFR1N0Y0MkhiWjNudEpXalVEemxfMGdRYV9uZUtvNUZQaENUcEVxMGRxTlVrRmJ2ZEE4M1p0cmJXcTRZTmhzTUpwWmdsZGVvUWg3YjRn?oc=5",
-      "date": "Fri, 06 Nov 2026 20:47:06 GMT",
-      "summary": "2027'de ehliyet almak cep yakacak! Maliyet 50 bin liraya yaklaşıyor &nbsp;&nbsp; Bursa Hayat Gazetesi",
-      "search_query": "Bursa kamu şoför alımı B ehliyet",
-      "first_seen": "2026-11-07T16:15:19.855260+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Bursa Uludağ Üniversitesi ve CW Enerji’den tarımda güneş enerjisi iş birliği - Bursavar",
-      "source": "Bursavar",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkhGaXNDWEh0dG1vQk54Um8yMmR2cjZVUUMxRGpIY2ZlTGQ5Q0Q4c0M1dzBqUjV5dVRYN3JCcDVsWmQzVzBydjh3OUlISXlacHFGQTR2djZkUVNYUUw4ZExNQlY3Y2lQOEUzWjJMWTFEV2hGR2NQalNlTGdDS2NrTzhHVGVZVlBOQXM3WUtkaXd4MDgtdXNKdmNlcXEwdXQ3bkU1ZFlVMFc0ZHg5WGx2dUtzZlNzZ9IBuwFBVV95cUxONXIyWGppMVNINkEyQlJIRmlVcGhxT3VBdUtHWm1mcGNNLUVfcV9yUFVoQXI2Yk9aMHlpYVRDcllWQWZmaU1TUmlvYVIwOGZGckdOZlFWVEpMNXVRb3ExX2E0UEJVdW50SkY0ckQ3Sl94Sy1sWTk2Y19velExMEdwcVBRTWNSeWs3Z3FmdHBXRTNOWTE3UDlLZWVkbThsVDZvdjh0Zi1lYjh2WHpWaTdTTjA2dGVOZUV2MldR?oc=5",
-      "date": "Fri, 06 Nov 2026 19:18:00 GMT",
-      "summary": "Bursa Uludağ Üniversitesi ve CW Enerji’den tarımda güneş enerjisi iş birliği &nbsp;&nbsp; Bursavar",
-      "search_query": "Bursa büro personeli alımı",
-      "first_seen": "2026-11-07T16:15:16.585621+00:00",
       "match_status": "Şartları kontrol et",
       "warnings": [
         "Ön lisans mezuniyet şartı kontrol edilmeli",
