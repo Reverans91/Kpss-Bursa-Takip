@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T12:58:22.127552+00:00",
+  "updated_at": "2026-12-08T05:57:33.845873+00:00",
   "source": "Google News RSS",
-  "total_jobs": 2,
+  "total_jobs": 0,
   "new_jobs": 0,
   "errors": [],
   "official_sources": [
@@ -69,39 +69,5 @@
       "Servis Rehber Personeli"
     ]
   },
-  "jobs": [
-    {
-      "title": "BTSO’da Sektör Temsilcileri ile Bursa’nın Geleceği Üzerine Görüşmeler Yapıldı - Ajans04",
-      "source": "Ajans04",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnkxU29fck96NHYxWjZWSVFJa0g1Nk9zbFd0TV82cnJLQTBFNjJyb0dXeVVZZ3hRTjF3STBfZ3dCNVVYY29KLUhJS0t6ZTZTWjZLaHNIU2h4dlg4MkJ0N2RKVkxCNjN6LU0tM29KNmhMNW1Cb0JzLUMwaVhSWjRLemYtZGlwSlRMcmFXclpEQ21EYWhFSHpBenRTUmVWYTRZUjNF?oc=5",
-      "date": "Sat, 07 Nov 2026 15:20:00 GMT",
-      "summary": "BTSO’da Sektör Temsilcileri ile Bursa’nın Geleceği Üzerine Görüşmeler Yapıldı &nbsp;&nbsp; Ajans04",
-      "search_query": "Bursa büro personeli alımı",
-      "first_seen": "2026-11-07T16:15:16.585675+00:00",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "Ön lisans mezuniyet şartı kontrol edilmeli",
-        "KPSS puan türü ilan metninden kontrol edilmeli",
-        "KPSS taban puanı ve 67 puanın yeterliliği kontrol edilmeli",
-        "Yaş sınırı 30-35 yaş aralığına göre kontrol edilmeli",
-        "Ehliyet şartı varsa B sınıfı olup olmadığı kontrol edilmeli",
-        "İlanın kabul ettiği bölümler/nitelik kodları kontrol edilmeli"
-      ],
-      "match_reasons": [
-        "Bursa ifadesi bulundu"
-      ]
-    },
-    {
-      "title": "Kurum dışı memur alımı 2026 İŞKUR'da yeni ilanlar yayımlandı belediyeler personel alıyor işte başvuru şartları - Son haberler",
-      "source": "Son haberler",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV3haUUhDczNRRnRFUlVmNnB2TVNIY2NZSkFVZ0tkVFAwb0NobklkYlh3T1Q5VTJqTEw2Zko5RHVrY2NmOHkya1RYSlhSMDRIbWNvd015VUJYZVJMR1I2cEZCMGRVamxmRk9pYlVEYVZZVm5ibk9MUGhiVTNOM2FHQkgyVjN2bnM4eWl6VmRaT2dxMHpYOHZHSms1NHFCcWVlM3pCa0NnNGN6U24tMFhhMlg2cVBFem1wYUVGV3M1Y1RkS3pSUHU5VVNzWHp1Ynk5QURXQ1VUXzJvQlF3NGV6aTUxVGc?oc=5",
-      "date": "Sat, 07 Nov 2026 14:26:00 GMT",
-      "search_query": "Bursa kamu personel alımı",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV3haUUhDczNRRnRFUlVmNnB2TVNIY2NZSkFVZ0tkVFAwb0NobklkYlh3T1Q5VTJqTEw2Zko5RHVrY2NmOHkya1RYSlhSMDRIbWNvd015VUJYZVJMR1I2cEZCMGRVamxmRk9pYlVEYVZZVm5ibk9MUGhiVTNOM2FHQkgyVjN2bnM4eWl6VmRaT2dxMHpYOHZHSms1NHFCcWVlM3pCa0NnNGN6U24tMFhhMlg2cVBFem1wYUVGV3M1Y1RkS3pSUHU5VVNzWHp1Ynk5QURXQ1VUXzJvQlF3NGV6aTUxVGc?oc=5\" target=\"_blank\">Kurum dışı memur alımı 2026 İŞKUR'da yeni ilanlar yayımlandı belediyeler personel alıyor işte başvuru şartları</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Son haberler</font>",
-      "match_status": "Şartları kontrol et",
-      "warnings": [
-        "KPSS P93 şartı ilanın metninde doğrulanmalı"
-      ]
-    }
-  ]
+  "jobs": []
 }
